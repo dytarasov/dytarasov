@@ -1,6 +1,6 @@
 ### Dmitriy Tarasov
 
-Software developer. Currently ML/AI engineering: LLM agents, RAG, tool calling. Also PostgreSQL and networking.
+Software developer. Currently ML/AI engineering: LLM agents, auto tunable harnesses, also PostgreSQL and networking.
 
 - LLM applications: extensive production experience building on open-weight and API models.
 - Agent harnesses: tool-calling loops, context and session management, guardrails, evaluation.
